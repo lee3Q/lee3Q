@@ -9,18 +9,6 @@
 
 ---
 
-## I begin with distrust.
-
-I do not believe suffering can be eliminated. I cannot take my own judgment, my will, or the systems I build for granted.
-
-I want to understand why I waver, why the world resists my understanding, and how I can continue to pursue what I believe in despite it.
-
-Literature once gave form to something I could not articulate. I want to create things capable of doing the same.
-
-Research, writing, and software are the means I have chosen.
-
----
-
 ## Main Work
 
 ### [Ouroboros](https://github.com/Q00/ouroboros)
@@ -57,7 +45,7 @@ My next direction is to make human intervention meaningful throughout the creati
 
 [Repository](https://github.com/Q00/ouroboros) · [Architecture & Philosophy](https://github.com/Q00/ouroboros/blob/main/docs/how-ouroboros-works.md) · [My merged contributions](https://github.com/Q00/ouroboros/pulls?q=is%3Apr+author%3Alee3Q+is%3Amerged)
 
-<details>
+<details open>
 <summary><b>Detailed Ouroboros contributions and current project metrics</b></summary>
 
 <!-- AUTO-OUROBOROS:START -->
@@ -90,42 +78,6 @@ I am a core maintainer of **Ouroboros**. My work focuses on turning ambiguous hu
 <!-- AUTO-OUROBOROS:END -->
 
 </details>
-
----
-
-## Personal Research & Projects
-
-### [Codbeing](https://github.com/lee3Q/codbeing)
-
-**Why do I waver?**
-
-An exploration of human judgment, behavior, and the gap between conviction and action.
-
-Codbeing separates decisions from hindsight and compares anticipated choices with actual behavior. Its long-term direction is to explore probabilistic models of human decisions under changing psychological, physiological, and environmental conditions.
-
-### [Human30](https://github.com/lee3Q/human30)
-
-**What happens when the conditions change?**
-
-An exploratory simulation of human behavior and collective interaction.
-
-Human30 investigates how fictional individuals with different bodies, memories, identities, and contexts respond to the same situation, and how changing those conditions alters their interactions.
-
-### Companion Core — formerly [Pullim](https://github.com/lee3Q/pullim)
-
-**What remains when everything feels uncertain?**
-
-A project that began with the desire to create something that would remain present when a person could no longer make sense of their own thoughts.
-
-Its direction extends toward persistent agent memory, continuity of interaction, consent, and emotional companionship without surrendering the individual's ability to decide.
-
-### Agent Environment Simulation
-
-*Research direction*
-
-An extension of Codbeing and Human30 into environments where agents interact, negotiate, cooperate, and compete.
-
-I want to investigate how individual decision-making and collective outcomes change under different rules, information constraints, and incentives.
 
 ---
 
@@ -191,10 +143,58 @@ I maintain Ouroboros and contribute to open-source projects across multiple lang
 
 ---
 
+## Personal Research & Projects
+
+### [Codbeing](https://github.com/lee3Q/codbeing)
+
+**Why do I waver?**
+
+An exploration of human judgment, behavior, and the gap between conviction and action.
+
+Codbeing separates decisions from hindsight and compares anticipated choices with actual behavior. Its long-term direction is to explore probabilistic models of human decisions under changing psychological, physiological, and environmental conditions.
+
+### [Human30](https://github.com/lee3Q/human30)
+
+**What happens when the conditions change?**
+
+An exploratory simulation of human behavior and collective interaction.
+
+Human30 investigates how fictional individuals with different bodies, memories, identities, and contexts respond to the same situation, and how changing those conditions alters their interactions.
+
+### Companion Core — formerly [Pullim](https://github.com/lee3Q/pullim)
+
+**What remains when everything feels uncertain?**
+
+A project that began with the desire to create something that would remain present when a person could no longer make sense of their own thoughts.
+
+Its direction extends toward persistent agent memory, continuity of interaction, consent, and emotional companionship without surrendering the individual's ability to decide.
+
+### Agent Environment Simulation
+
+*Research direction*
+
+An extension of Codbeing and Human30 into environments where agents interact, negotiate, cooperate, and compete.
+
+I want to investigate how individual decision-making and collective outcomes change under different rules, information constraints, and incentives.
+
+---
+
+## I begin with distrust.
+
+I do not believe suffering can be eliminated. I cannot take my own judgment, my will, or the systems I build for granted.
+
+I want to understand why I waver, why the world resists my understanding, and how I can continue to pursue what I believe in despite it.
+
+Literature once gave form to something I could not articulate. I want to create things capable of doing the same.
+
+Research, writing, and software are the means I have chosen.
+
+---
+
 ## Writing
 
 I write about the human mind, uncertainty, suffering, conviction, and technology.
 
 Writing and software are different ways of examining and expressing the questions I have not resolved.
 
-[LinkedIn](https://www.linkedin.com/in/lee39/)
+[LinkedIn](https://www.linkedin.com/in/lee3q/)
