@@ -218,7 +218,6 @@ def build_sections(token: str | None) -> tuple[str, str, str]:
     # 1. Badges block
     badges_block = "\n".join(
         [
-            "[![Ouro Labs](https://img.shields.io/badge/Ouro_Labs-Co--founder-0F172A?style=flat-square)](https://ourolabs.vercel.app/)",
             f"[![Ouroboros](https://img.shields.io/badge/Ouroboros-Core_Maintainer_({ouroboros_count}_Merged_PRs)-4338CA?style=flat-square&logo=github&logoColor=white)](https://github.com/Q00/ouroboros/pulls?q=is%3Apr+author%3A{USERNAME}+is%3Amerged)",
             f"[![Upstream OSS](https://img.shields.io/badge/Open_Source-{total_external_prs}_Merged_PRs_Across_{total_public_repos}_Projects-047857?style=flat-square&logo=git&logoColor=white)](https://github.com/search?q=is%3Apr+author%3A{USERNAME}+is%3Amerged+is%3Apublic+-user%3A{USERNAME}&type=pullrequests)",
         ]
@@ -242,7 +241,7 @@ def build_sections(token: str | None) -> tuple[str, str, str]:
 
 **Open-source Agent OS for Specification-First AI Software Development**
 
-I am a core maintainer of **Ouroboros** and a co-founder of **[Ouro Labs](https://ourolabs.vercel.app/)**. My work focuses on turning ambiguous human requests into explicit specifications (`Seed`), coordinating multi-runtime agent execution, and preserving verifiable evidence so people can audit the outcome.
+I am a core maintainer of **Ouroboros**. My work focuses on turning ambiguous human requests into explicit specifications (`Seed`), coordinating multi-runtime agent execution, and preserving verifiable evidence so people can audit the outcome.
 
 - **Verification & Evidence Integrity:** Binding file-modification claims to observed tool-call receipts, isolating source checks from runtime assertions, and rejecting malformed semantic evaluation scores.
 - **Execution & Lifecycle Recovery:** Background-job polling and recovery, cancellation lifecycle management, checkpoint compatibility, and unified runner assembly.

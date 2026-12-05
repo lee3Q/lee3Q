@@ -1,9 +1,8 @@
 # Lee Sang Gyu (이상규)
 
-**Co-founder, [Ouro Labs](https://ourolabs.vercel.app/)** · **Core Maintainer, [Ouroboros](https://github.com/Q00/ouroboros)**
+**Core Maintainer, [Ouroboros](https://github.com/Q00/ouroboros)**
 
 <!-- AUTO-BADGES:START -->
-[![Ouro Labs](https://img.shields.io/badge/Ouro_Labs-Co--founder-0F172A?style=flat-square)](https://ourolabs.vercel.app/)
 [![Ouroboros](https://img.shields.io/badge/Ouroboros-Core_Maintainer_(60_Merged_PRs)-4338CA?style=flat-square&logo=github&logoColor=white)](https://github.com/Q00/ouroboros/pulls?q=is%3Apr+author%3Alee3Q+is%3Amerged)
 [![Upstream OSS](https://img.shields.io/badge/Open_Source-137_Merged_PRs_Across_26_Projects-047857?style=flat-square&logo=git&logoColor=white)](https://github.com/search?q=is%3Apr+author%3Alee3Q+is%3Amerged+is%3Apublic+-user%3Alee3Q&type=pullrequests)
 <!-- AUTO-BADGES:END -->
@@ -66,7 +65,7 @@ My next direction is to make human intervention meaningful throughout the creati
 
 **Open-source Agent OS for Specification-First AI Software Development**
 
-I am a core maintainer of **Ouroboros** and a co-founder of **[Ouro Labs](https://ourolabs.vercel.app/)**. My work focuses on turning ambiguous human requests into explicit specifications (`Seed`), coordinating multi-runtime agent execution, and preserving verifiable evidence so people can audit the outcome.
+I am a core maintainer of **Ouroboros**. My work focuses on turning ambiguous human requests into explicit specifications (`Seed`), coordinating multi-runtime agent execution, and preserving verifiable evidence so people can audit the outcome.
 
 - **Verification & Evidence Integrity:** Binding file-modification claims to observed tool-call receipts, isolating source checks from runtime assertions, and rejecting malformed semantic evaluation scores.
 - **Execution & Lifecycle Recovery:** Background-job polling and recovery, cancellation lifecycle management, checkpoint compatibility, and unified runner assembly.
@@ -91,18 +90,6 @@ I am a core maintainer of **Ouroboros** and a co-founder of **[Ouro Labs](https:
 <!-- AUTO-OUROBOROS:END -->
 
 </details>
-
-### [OOO Seed](https://ourolabs.vercel.app/seed/)
-
-**Bringing Ouroboros into practice**
-
-A technology is not meaningful simply because its architecture is convincing. It must encounter real people, their problems, and their limitations.
-
-OOO Seed is a hands-on community where professionals, founders, and domain experts explore AI through their own work.
-
-Through Ouro Labs, I help develop a culture in which people question AI outputs, establish their own criteria, build things, and examine what actually works.
-
-For me, Seed is an opportunity to bring these ideas beyond software and into the lives of people.
 
 ---
 
