@@ -4,7 +4,7 @@
 
 <!-- AUTO-BADGES:START -->
 [![Ouroboros](https://img.shields.io/badge/Ouroboros-Core_Maintainer_(60_Merged_PRs)-4338CA?style=flat-square&logo=github&logoColor=white)](https://github.com/Q00/ouroboros/pulls?q=is%3Apr+author%3Alee3Q+is%3Amerged)
-[![Upstream OSS](https://img.shields.io/badge/Open_Source-140_Merged_PRs_Across_26_Projects-047857?style=flat-square&logo=git&logoColor=white)](https://github.com/search?q=is%3Apr+author%3Alee3Q+is%3Amerged+is%3Apublic+-user%3Alee3Q&type=pullrequests)
+[![Upstream OSS](https://img.shields.io/badge/Open_Source-137_Merged_PRs_Across_26_Projects-047857?style=flat-square&logo=git&logoColor=white)](https://github.com/search?q=is%3Apr+author%3Alee3Q+is%3Amerged+is%3Apublic+-user%3Alee3Q&type=pullrequests)
 <!-- AUTO-BADGES:END -->
 
 ---
@@ -151,7 +151,7 @@ I maintain Ouroboros and contribute to open-source projects across multiple lang
 | **[dependency-cruiser](https://github.com/sverweij/dependency-cruiser)** | ⭐ 7.5k | `JavaScript` | No empty first line when the first word is wider than the wrap width ([#1121](https://github.com/sverweij/dependency-cruiser/pull/1121)) |
 | **[Trafilatura](https://github.com/adbar/trafilatura)** | ⭐ 7.3k | `Python` | Guarding baseline JSON extraction against Discourse topics whose `posts` field is not a list ([#1088](https://github.com/adbar/trafilatura/pull/1088)) |
 | **[buku](https://github.com/jarun/buku)** | ⭐ 7.3k | `Python / SQLite` | Escaping SQL `LIKE` wildcards (`_` and `%`) in `--deep` and tag search queries ([#915](https://github.com/jarun/buku/pull/915)) |
-| **[doxygen](https://github.com/doxygen/doxygen)** | ⭐ 6.6k | `C++` | **5 merged PRs** including [#12464](https://github.com/doxygen/doxygen/pull/12464), [#12468](https://github.com/doxygen/doxygen/pull/12468), [#12469](https://github.com/doxygen/doxygen/pull/12469), [#12471](https://github.com/doxygen/doxygen/pull/12471), [#12472](https://github.com/doxygen/doxygen/pull/12472) ([All 5 merged PRs](https://github.com/doxygen/doxygen/pulls?q=is%3Apr+author%3Alee3Q+is%3Amerged)) |
+| **[doxygen](https://github.com/doxygen/doxygen)** | ⭐ 6.6k | `C++` | Issue #12462 SOURCE_BROWSER and WARN_NO_PARAMDOC cause strange warnings ([#12464](https://github.com/doxygen/doxygen/pull/12464)); Use plain-text group title in collaboration graph caption and nodes ([#12468](https://github.com/doxygen/doxygen/pull/12468)) |
 | **[user-scanner](https://github.com/kaifcodec/user-scanner)** | ⭐ 5.9k | `Python` | Resolving non-stem validator names in library mode and rejecting malformed open CLI ranges missing an end bound ([#772](https://github.com/kaifcodec/user-scanner/pull/772), [#773](https://github.com/kaifcodec/user-scanner/pull/773)) |
 | **[lancet](https://github.com/duke-git/lancet)** | ⭐ 5.3k | `Go` | **16 merged PRs** including [#413](https://github.com/duke-git/lancet/pull/413), [#414](https://github.com/duke-git/lancet/pull/414), [#415](https://github.com/duke-git/lancet/pull/415), [#416](https://github.com/duke-git/lancet/pull/416), [#417](https://github.com/duke-git/lancet/pull/417) ([All 16 merged PRs](https://github.com/duke-git/lancet/pulls?q=is%3Apr+author%3Alee3Q+is%3Amerged)) |
 | **[ThinkJS](https://github.com/thinkjs/thinkjs)** | ⭐ 5.3k | `JavaScript` | Fixing `requiredWith` validator method leakage, `escapeHtml` `&quot;` entity encoding, and shared router default mutation ([#1792](https://github.com/thinkjs/thinkjs/pull/1792), [#1793](https://github.com/thinkjs/thinkjs/pull/1793), [#1794](https://github.com/thinkjs/thinkjs/pull/1794)) |
