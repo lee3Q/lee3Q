@@ -4,7 +4,7 @@
 
 <!-- AUTO-BADGES:START -->
 [![Ouroboros](https://img.shields.io/badge/Ouroboros-Core_Maintainer_(60_Merged_PRs)-4338CA?style=flat-square&logo=github&logoColor=white)](https://github.com/Q00/ouroboros/pulls?q=is%3Apr+author%3Alee3Q+is%3Amerged)
-[![Upstream OSS](https://img.shields.io/badge/Open_Source-140_Merged_PRs_Across_26_Projects-047857?style=flat-square&logo=git&logoColor=white)](https://github.com/search?q=is%3Apr+author%3Alee3Q+is%3Amerged+is%3Apublic+-user%3Alee3Q&type=pullrequests)
+[![Upstream OSS](https://img.shields.io/badge/Open_Source-142_Merged_PRs_Across_28_Projects-047857?style=flat-square&logo=git&logoColor=white)](https://github.com/search?q=is%3Apr+author%3Alee3Q+is%3Amerged+is%3Apublic+-user%3Alee3Q&type=pullrequests)
 <!-- AUTO-BADGES:END -->
 
 ---
@@ -108,10 +108,12 @@ I maintain Ouroboros and contribute to open-source projects across multiple lang
 | **[lancet](https://github.com/duke-git/lancet)** | ⭐ 5.3k | `Go` | **16 merged PRs** including [#413](https://github.com/duke-git/lancet/pull/413), [#414](https://github.com/duke-git/lancet/pull/414), [#415](https://github.com/duke-git/lancet/pull/415), [#416](https://github.com/duke-git/lancet/pull/416), [#417](https://github.com/duke-git/lancet/pull/417) ([All 16 merged PRs](https://github.com/duke-git/lancet/pulls?q=is%3Apr+author%3Alee3Q+is%3Amerged)) |
 | **[ThinkJS](https://github.com/thinkjs/thinkjs)** | ⭐ 5.3k | `JavaScript` | Fixing `requiredWith` validator method leakage, `escapeHtml` `&quot;` entity encoding, and shared router default mutation ([#1792](https://github.com/thinkjs/thinkjs/pull/1792), [#1793](https://github.com/thinkjs/thinkjs/pull/1793), [#1794](https://github.com/thinkjs/thinkjs/pull/1794)) |
 | **[MiniExcel](https://github.com/mini-software/MiniExcel)** | ⭐ 3.7k | `C#` | Write template sheet elements in schema order ([#1079](https://github.com/mini-software/MiniExcel/pull/1079)) |
-| **[Gajae Code](https://github.com/Yeachan-Heo/gajae-code)** | ⭐ 3.1k | `TypeScript` | **24 merged PRs** across provider stream/abort controls, SSE/EditorConfig/Markdown parsers, CLI/TUI handling, and session analytics ([All 24 merged PRs](https://github.com/Yeachan-Heo/gajae-code/pulls?q=is%3Apr+author%3Alee3Q+is%3Amerged)) |
+| **[Gajae Code](https://github.com/Yeachan-Heo/gajae-code)** | ⭐ 3.2k | `TypeScript` | **24 merged PRs** across provider stream/abort controls, SSE/EditorConfig/Markdown parsers, CLI/TUI handling, and session analytics ([All 24 merged PRs](https://github.com/Yeachan-Heo/gajae-code/pulls?q=is%3Apr+author%3Alee3Q+is%3Amerged)) |
 | **[khal](https://github.com/pimutils/khal)** | ⭐ 3.1k | `Python` | Avoid yearless date parsing warnings while preserving parse errors ([#1510](https://github.com/pimutils/khal/pull/1510)) |
 | **[sysinfo](https://github.com/GuillaumeGomez/sysinfo)** | ⭐ 2.8k | `Rust` | Fix Linux boot_time fallback returning uptime instead of an epoch time ([#1835](https://github.com/GuillaumeGomez/sysinfo/pull/1835)) |
 | **[sq](https://github.com/neilotoole/sq)** | ⭐ 2.6k | `Go` | Ingest integers above 2^53 without losing precision ([#1433](https://github.com/neilotoole/sq/pull/1433)) |
+| **[calamine](https://github.com/tafia/calamine)** | ⭐ 2.5k | `Rust` | Xls: return an error on truncated formula tokens ([#852](https://github.com/tafia/calamine/pull/852)) |
+| **[fjall](https://github.com/fjall-rs/fjall)** | ⭐ 2.5k | `Rust` | Restore sequence number counter from the meta keyspace on recovery ([#361](https://github.com/fjall-rs/fjall/pull/361)) |
 | **[sipsorcery](https://github.com/sipsorcery-org/sipsorcery)** | ⭐ 2.0k | `C#` | Apply transport parameter to REGISTER Contact placeholder on non-UDP send ([#1952](https://github.com/sipsorcery-org/sipsorcery/pull/1952)); Log a warning when a BUNDLE group reuses a payload type for different formats ([#1953](https://github.com/sipsorcery-org/sipsorcery/pull/1953)) |
 
 <details>
