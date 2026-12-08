@@ -4,7 +4,7 @@
 
 <!-- AUTO-BADGES:START -->
 [![Ouroboros](https://img.shields.io/badge/Ouroboros-Core_Maintainer_(60_Merged_PRs)-4338CA?style=flat-square&logo=github&logoColor=white)](https://github.com/Q00/ouroboros/pulls?q=is%3Apr+author%3Alee3Q+is%3Amerged)
-[![Upstream OSS](https://img.shields.io/badge/Open_Source-142_Merged_PRs_Across_28_Projects-047857?style=flat-square&logo=git&logoColor=white)](https://github.com/search?q=is%3Apr+author%3Alee3Q+is%3Amerged+is%3Apublic+-user%3Alee3Q&type=pullrequests)
+[![Upstream OSS](https://img.shields.io/badge/Open_Source-143_Merged_PRs_Across_29_Projects-047857?style=flat-square&logo=git&logoColor=white)](https://github.com/search?q=is%3Apr+author%3Alee3Q+is%3Amerged+is%3Apublic+-user%3Alee3Q&type=pullrequests)
 <!-- AUTO-BADGES:END -->
 
 ---
@@ -90,14 +90,14 @@ I maintain Ouroboros and contribute to open-source projects across multiple lang
 <!-- AUTO-OSS:START -->
 | Project | Stars | Stack | Merged Contributions |
 | :--- | :---: | :--- | :--- |
-| **[Oh My ClaudeCode (OMC)](https://github.com/Yeachan-Heo/oh-my-claudecode)** | ⭐ 41.2k | `TypeScript` | Preflight context-threshold validation and read-budget env override guards preventing malformed values from silently activating ([#4069](https://github.com/Yeachan-Heo/oh-my-claudecode/pull/4069), [#4070](https://github.com/Yeachan-Heo/oh-my-claudecode/pull/4070), [#4071](https://github.com/Yeachan-Heo/oh-my-claudecode/pull/4071)) |
+| **[Oh My ClaudeCode (OMC)](https://github.com/Yeachan-Heo/oh-my-claudecode)** | ⭐ 41.3k | `TypeScript` | Preflight context-threshold validation and read-budget env override guards preventing malformed values from silently activating ([#4069](https://github.com/Yeachan-Heo/oh-my-claudecode/pull/4069), [#4070](https://github.com/Yeachan-Heo/oh-my-claudecode/pull/4070), [#4071](https://github.com/Yeachan-Heo/oh-my-claudecode/pull/4071)) |
 | **[Oh My Codex (OMX)](https://github.com/Yeachan-Heo/oh-my-codex)** | ⭐ 33.9k | `TypeScript` | Stripping OSC terminal-control sequences from notification text and surfacing resolved config paths in `doctor` ([#3691](https://github.com/Yeachan-Heo/oh-my-codex/pull/3691), [#3693](https://github.com/Yeachan-Heo/oh-my-codex/pull/3693), [#3694](https://github.com/Yeachan-Heo/oh-my-codex/pull/3694)) |
 | **[OpenCodex](https://github.com/lidge-jun/opencodex)** | ⭐ 18.9k | `TypeScript / Bun` | Portable Bun test batch execution for macOS environments without GNU `timeout` ([#5456](https://github.com/lidge-jun/opencodex/pull/5456)) |
 | **[Dexie.js](https://github.com/dexie/Dexie.js)** | ⭐ 14.7k | `TypeScript` | Pass the depth counter into KeyPaths array elements (fixes #2373) ([#2374](https://github.com/dexie/Dexie.js/pull/2374)) |
-| **[Pillow](https://github.com/python-pillow/Pillow)** | ⭐ 14.0k | `Python / C` | Raising `SyntaxError` when a SPIDER image within a stack is opened directly ([#10425](https://github.com/python-pillow/Pillow/pull/10425)) |
+| **[Pillow](https://github.com/python-pillow/Pillow)** | ⭐ 14.1k | `Python / C` | Raising `SyntaxError` when a SPIDER image within a stack is opened directly ([#10425](https://github.com/python-pillow/Pillow/pull/10425)) |
 | **[LZ4](https://github.com/lz4/lz4)** | ⭐ 13.0k | `C` | Aligning pass-through behavior for `--stdout`/`--to-stdout` with `-c`, and extra-operand handling for `--force`/`--no-force` with `-f` ([#2062](https://github.com/lz4/lz4/pull/2062), [#2075](https://github.com/lz4/lz4/pull/2075)) |
 | **[dust](https://github.com/bootandy/dust)** | ⭐ 12.9k | `Rust` | Reject min-size values that overflow ([#647](https://github.com/bootandy/dust/pull/647)) |
-| **[SQLFluff](https://github.com/sqlfluff/sqlfluff)** | ⭐ 10.0k | `Python` | Hive dialect `GROUP BY` grammar support for trailing `WITH ROLLUP` and `WITH CUBE` clauses ([#8974](https://github.com/sqlfluff/sqlfluff/pull/8974)) |
+| **[SQLFluff](https://github.com/sqlfluff/sqlfluff)** | ⭐ 10.1k | `Python` | Hive dialect `GROUP BY` grammar support for trailing `WITH ROLLUP` and `WITH CUBE` clauses ([#8974](https://github.com/sqlfluff/sqlfluff/pull/8974)) |
 | **[javalin](https://github.com/javalin/javalin)** | ⭐ 8.4k | `Kotlin` | **5 merged PRs** including [#2697](https://github.com/javalin/javalin/pull/2697), [#2698](https://github.com/javalin/javalin/pull/2698), [#2720](https://github.com/javalin/javalin/pull/2720), [#2723](https://github.com/javalin/javalin/pull/2723), [#2729](https://github.com/javalin/javalin/pull/2729) ([All 5 merged PRs](https://github.com/javalin/javalin/pulls?q=is%3Apr+author%3Alee3Q+is%3Amerged)) |
 | **[opencommit](https://github.com/di-sukharev/opencommit)** | ⭐ 7.6k | `JavaScript` | Prioritize changed lines over diff context (#427) ([#611](https://github.com/di-sukharev/opencommit/pull/611)) |
 | **[dependency-cruiser](https://github.com/sverweij/dependency-cruiser)** | ⭐ 7.5k | `JavaScript` | No empty first line when the first word is wider than the wrap width ([#1121](https://github.com/sverweij/dependency-cruiser/pull/1121)) |
@@ -115,6 +115,7 @@ I maintain Ouroboros and contribute to open-source projects across multiple lang
 | **[calamine](https://github.com/tafia/calamine)** | ⭐ 2.5k | `Rust` | Xls: return an error on truncated formula tokens ([#852](https://github.com/tafia/calamine/pull/852)) |
 | **[fjall](https://github.com/fjall-rs/fjall)** | ⭐ 2.5k | `Rust` | Restore sequence number counter from the meta keyspace on recovery ([#361](https://github.com/fjall-rs/fjall/pull/361)) |
 | **[sipsorcery](https://github.com/sipsorcery-org/sipsorcery)** | ⭐ 2.0k | `C#` | Apply transport parameter to REGISTER Contact placeholder on non-UDP send ([#1952](https://github.com/sipsorcery-org/sipsorcery/pull/1952)); Log a warning when a BUNDLE group reuses a payload type for different formats ([#1953](https://github.com/sipsorcery-org/sipsorcery/pull/1953)) |
+| **[System.IO.Abstractions](https://github.com/TestableIO/System.IO.Abstractions)** | ⭐ 1.6k | `C#` | Make MockFileStream flush tolerant of concurrent file deletion ([#1614](https://github.com/TestableIO/System.IO.Abstractions/pull/1614)) |
 
 <details>
 <summary><b>All 24 merged PRs in Gajae Code</b></summary>
