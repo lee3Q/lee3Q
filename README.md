@@ -7,7 +7,7 @@ I work on agent runtimes, execution recovery, and verification.
 > **I begin with distrust.** When an agent says the work is done, I want to see what ran and what changed.
 
 <!-- AUTO-SUMMARY:START -->
-[156 public merged PRs across 30 repositories](https://github.com/search?q=is%3Apr%20author%3Alee3Q%20is%3Amerged%20is%3Apublic%20-user%3Alee3Q&type=pullrequests) outside my personal GitHub namespace.
+[158 public merged PRs across 31 repositories](https://github.com/search?q=is%3Apr%20author%3Alee3Q%20is%3Amerged%20is%3Apublic%20-user%3Alee3Q&type=pullrequests) outside my personal GitHub namespace.
 <!-- AUTO-SUMMARY:END -->
 
 ## Primary work
@@ -54,6 +54,7 @@ My main upstream focus is provider streaming and cancellation in Gajae Code.
 - **oh-my-codex** · [3 merged PRs](https://github.com/Yeachan-Heo/oh-my-codex/pulls?q=is%3Apr%20author%3Alee3Q%20is%3Amerged)
 - **buku** · [2 merged PRs](https://github.com/jarun/buku/pulls?q=is%3Apr%20author%3Alee3Q%20is%3Amerged)
 - **user-scanner** · [2 merged PRs](https://github.com/kaifcodec/user-scanner/pulls?q=is%3Apr%20author%3Alee3Q%20is%3Amerged)
+- **ourolabs-web** · [2 merged PRs](https://github.com/Ouro-labs/ourolabs-web/pulls?q=is%3Apr%20author%3Alee3Q%20is%3Amerged)
 - **sipsorcery** · [2 merged PRs](https://github.com/sipsorcery-org/sipsorcery/pulls?q=is%3Apr%20author%3Alee3Q%20is%3Amerged)
 
 </details>
@@ -76,7 +77,7 @@ My main upstream focus is provider streaming and cancellation in Gajae Code.
 - **fjall** · [fix: restore sequence number counter from the meta keyspace on recovery](https://github.com/fjall-rs/fjall/pull/361)
 - **kevin** · [Fix critical device stop, bridge access and demo reporting failures](https://github.com/sergiobuilds/kevin/pull/16)
 - **khal** · [Avoid yearless date parsing warnings while preserving parse errors](https://github.com/pimutils/khal/pull/1510)
-- **MiniExcel** · [Write template sheet elements in schema order](https://github.com/mini-software/MiniExcel/pull/1079)
+- **Luovell** · [Write template sheet elements in schema order](https://github.com/mini-software/Luovell/pull/1079)
 - **opencodex** · [fix(ci): run Bun test batches without GNU timeout](https://github.com/lidge-jun/opencodex/pull/5456)
 - **opencommit** · [fix(prompts): prioritize changed lines over diff context (#427)](https://github.com/di-sukharev/opencommit/pull/611)
 - **ouroboros-site** · [Clarify uv prerequisite for Claude plugin](https://github.com/Ouro-labs/ouroboros-site/pull/13)
