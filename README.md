@@ -7,7 +7,7 @@ I work on agent runtimes, execution recovery, and verification.
 > **I begin with distrust.** When an agent says the work is done, I want to see what ran and what changed.
 
 <!-- AUTO-SUMMARY:START -->
-[159 public merged PRs across 32 repositories](https://github.com/search?q=is%3Apr%20author%3Alee3Q%20is%3Amerged%20is%3Apublic%20-user%3Alee3Q&type=pullrequests) outside my personal GitHub namespace.
+[165 public merged PRs across 33 repositories](https://github.com/search?q=is%3Apr%20author%3Alee3Q%20is%3Amerged%20is%3Apublic%20-user%3Alee3Q&type=pullrequests) outside my personal GitHub namespace.
 <!-- AUTO-SUMMARY:END -->
 
 ## Primary work
@@ -22,7 +22,7 @@ Ouroboros turns a conversation into a specification, runs it through an agent, a
 - **Maintenance** · Reviewed provider test fixes and merged a contributor’s logging fix. [Example review](https://github.com/Q00/ouroboros/pull/2753#pullrequestreview-5637796570) · [Example merge](https://github.com/Q00/ouroboros/pull/2710)
 
 <!-- AUTO-PRIMARY:START -->
-[60 merged PRs](https://github.com/Q00/ouroboros/pulls?q=is%3Apr%20author%3Alee3Q%20is%3Amerged) in Ouroboros · [Project architecture](https://github.com/Q00/ouroboros/blob/main/docs/how-ouroboros-works.md)
+[65 merged PRs](https://github.com/Q00/ouroboros/pulls?q=is%3Apr%20author%3Alee3Q%20is%3Amerged) in Ouroboros · [Project architecture](https://github.com/Q00/ouroboros/blob/main/docs/how-ouroboros-works.md)
 <!-- AUTO-PRIMARY:END -->
 
 ## Recurring upstream contributions
@@ -75,6 +75,7 @@ My main upstream focus is provider streaming and cancellation in Gajae Code.
 - **dependency-cruiser** · [fix: no empty first line when the first word is wider than the wrap width](https://github.com/sverweij/dependency-cruiser/pull/1121)
 - **dust** · [fix(config): reject min-size values that overflow](https://github.com/bootandy/dust/pull/647)
 - **fjall** · [fix: restore sequence number counter from the meta keyspace on recovery](https://github.com/fjall-rs/fjall/pull/361)
+- **grape** · [Allow scalar custom type fallback after collection coercion](https://github.com/ruby-grape/grape/pull/3109)
 - **kevin** · [Fix critical device stop, bridge access and demo reporting failures](https://github.com/sergiobuilds/kevin/pull/16)
 - **khal** · [Avoid yearless date parsing warnings while preserving parse errors](https://github.com/pimutils/khal/pull/1510)
 - **Luovell** · [Write template sheet elements in schema order](https://github.com/mini-software/Luovell/pull/1079)
