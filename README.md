@@ -7,7 +7,7 @@ I work on agent runtimes, execution recovery, and verification.
 > **I begin with distrust.** When an agent says the work is done, I want to see what ran and what changed.
 
 <!-- AUTO-SUMMARY:START -->
-[165 public merged PRs across 33 repositories](https://github.com/search?q=is%3Apr%20author%3Alee3Q%20is%3Amerged%20is%3Apublic%20-user%3Alee3Q&type=pullrequests) outside my personal GitHub namespace.
+[168 public merged PRs across 34 repositories](https://github.com/search?q=is%3Apr%20author%3Alee3Q%20is%3Amerged%20is%3Apublic%20-user%3Alee3Q&type=pullrequests) outside my personal GitHub namespace.
 <!-- AUTO-SUMMARY:END -->
 
 ## Primary work
@@ -22,7 +22,7 @@ Ouroboros turns a conversation into a specification, runs it through an agent, a
 - **Maintenance** · Reviewed provider test fixes and merged a contributor’s logging fix. [Example review](https://github.com/Q00/ouroboros/pull/2753#pullrequestreview-5637796570) · [Example merge](https://github.com/Q00/ouroboros/pull/2710)
 
 <!-- AUTO-PRIMARY:START -->
-[65 merged PRs](https://github.com/Q00/ouroboros/pulls?q=is%3Apr%20author%3Alee3Q%20is%3Amerged) in Ouroboros · [Project architecture](https://github.com/Q00/ouroboros/blob/main/docs/how-ouroboros-works.md)
+[67 merged PRs](https://github.com/Q00/ouroboros/pulls?q=is%3Apr%20author%3Alee3Q%20is%3Amerged) in Ouroboros · [Project architecture](https://github.com/Q00/ouroboros/blob/main/docs/how-ouroboros-works.md)
 <!-- AUTO-PRIMARY:END -->
 
 ## Recurring upstream contributions
@@ -87,6 +87,7 @@ My main upstream focus is provider streaming and cancellation in Gajae Code.
 - **sysinfo** · [Fix Linux boot\_time fallback returning uptime instead of an epoch time](https://github.com/GuillaumeGomez/sysinfo/pull/1835)
 - **System.IO.Abstractions** · [fix: make MockFileStream flush tolerant of concurrent file deletion](https://github.com/TestableIO/System.IO.Abstractions/pull/1614)
 - **trafilatura** · [fix(baseline): skip Discourse topics whose posts are not a list](https://github.com/adbar/trafilatura/pull/1088)
+- **Understand-Anything** · [fix(merge): preserve subdomain relationships and recover publication](https://github.com/KnowifyLab/Understand-Anything/pull/763)
 
 </details>
 <!-- AUTO-ONE-OFF:END -->
