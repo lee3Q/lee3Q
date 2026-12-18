@@ -7,7 +7,7 @@ I work on agent runtimes, execution recovery, and verification.
 > **I begin with distrust.** When an agent says the work is done, I want to see what ran and what changed.
 
 <!-- AUTO-SUMMARY:START -->
-[168 public merged PRs across 34 repositories](https://github.com/search?q=is%3Apr%20author%3Alee3Q%20is%3Amerged%20is%3Apublic%20-user%3Alee3Q&type=pullrequests) outside my personal GitHub namespace.
+[169 public merged PRs across 35 repositories](https://github.com/search?q=is%3Apr%20author%3Alee3Q%20is%3Amerged%20is%3Apublic%20-user%3Alee3Q&type=pullrequests) outside my personal GitHub namespace.
 <!-- AUTO-SUMMARY:END -->
 
 ## Primary work
@@ -82,6 +82,7 @@ My main upstream focus is provider streaming and cancellation in Gajae Code.
 - **opencodex** · [fix(ci): run Bun test batches without GNU timeout](https://github.com/lidge-jun/opencodex/pull/5456)
 - **opencommit** · [fix(prompts): prioritize changed lines over diff context (#427)](https://github.com/di-sukharev/opencommit/pull/611)
 - **ouroboros-site** · [Clarify uv prerequisite for Claude plugin](https://github.com/Ouro-labs/ouroboros-site/pull/13)
+- **ozzo-validation** · [fix: check map key assignability in the right direction](https://github.com/go-ozzo/ozzo-validation/pull/237)
 - **resvg** · [Ignore references from \`display="none"\` elements when detecting circular references](https://github.com/linebender/resvg/pull/1271)
 - **sq** · [fix(json): ingest integers above 2^53 without losing precision](https://github.com/neilotoole/sq/pull/1433)
 - **sysinfo** · [Fix Linux boot\_time fallback returning uptime instead of an epoch time](https://github.com/GuillaumeGomez/sysinfo/pull/1835)
