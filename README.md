@@ -7,7 +7,7 @@ I work on agent runtimes, execution recovery, and verification.
 > **I begin with distrust.** When an agent says the work is done, I want to see what ran and what changed.
 
 <!-- AUTO-SUMMARY:START -->
-[171 public merged PRs across 37 repositories](https://github.com/search?q=is%3Apr%20author%3Alee3Q%20is%3Amerged%20is%3Apublic%20-user%3Alee3Q&type=pullrequests) outside my personal GitHub namespace.
+[172 public merged PRs across 37 repositories](https://github.com/search?q=is%3Apr%20author%3Alee3Q%20is%3Amerged%20is%3Apublic%20-user%3Alee3Q&type=pullrequests) outside my personal GitHub namespace.
 <!-- AUTO-SUMMARY:END -->
 
 ## Primary work
@@ -22,7 +22,7 @@ Ouroboros turns a conversation into a specification, runs it through an agent, a
 - **Maintenance** · Reviewed provider test fixes and merged a contributor’s logging fix. [Example review](https://github.com/Q00/ouroboros/pull/2753#pullrequestreview-5637796570) · [Example merge](https://github.com/Q00/ouroboros/pull/2710)
 
 <!-- AUTO-PRIMARY:START -->
-[67 merged PRs](https://github.com/Q00/ouroboros/pulls?q=is%3Apr%20author%3Alee3Q%20is%3Amerged) in Ouroboros · [Project architecture](https://github.com/Q00/ouroboros/blob/main/docs/how-ouroboros-works.md)
+[68 merged PRs](https://github.com/Q00/ouroboros/pulls?q=is%3Apr%20author%3Alee3Q%20is%3Amerged) in Ouroboros · [Project architecture](https://github.com/Q00/ouroboros/blob/main/docs/how-ouroboros-works.md)
 <!-- AUTO-PRIMARY:END -->
 
 ## Recurring upstream contributions
