@@ -45,7 +45,7 @@
         "guid": "setup-maintenance",
         "status": "active",
         "name": "Ouroboros installation and upgrade maintenance",
-        "description": "I'm requesting USD 10,000 for about 160 hours of personal maintenance over one year. I plan to spend 60 hours reproducing installation and upgrade reports using synthetic configurations, 70 hours preparing small fixes and regression tests, and 30 hours retesting supported upgrade paths and documenting recovery steps. I'll keep a public list of reproducible cases with links to proposed fixes, test results and any issues that remain open. This budget excludes earlier contributions, donated subscriptions and any work charged to a research grant. This is an individual request. It does not commit the project team to a release.",
+        "description": "I'm requesting USD 10,000 for 160 hours over one year. I'll spend 60 hours reproducing setup failures with synthetic settings, 70 writing fixes and regression tests, and 30 retesting upgrades and documenting recovery steps. I'll publish a list of cases with proposed fixes, test results and unresolved issues. This covers only my future work. It excludes donated subscriptions and hours funded by research grants. The team makes no release commitment.",
         "amount": 10000,
         "currency": "USD",
         "frequency": "one-time",
