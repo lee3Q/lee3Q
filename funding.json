@@ -1,0 +1,58 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.1.json",
+  "version": "v1.1.1",
+  "entity": {
+    "type": "individual",
+    "role": "maintainer",
+    "name": "Sanggyu Lee",
+    "email": "andy53295774@gmail.com",
+    "description": "I'm Sanggyu Lee (lee3Q), an unpaid core maintainer of Ouroboros. I'm seeking support for my own maintenance work on installation and upgrades. I fixed a setup failure that blocked people who had restored their credentials but lost their runtime configuration. I also updated the CLI and two guides to explain how to switch modes while keeping existing plugins.\n\nhttps://github.com/Q00/ouroboros/pull/3195\nhttps://github.com/Q00/ouroboros/pull/3156",
+    "webpageUrl": {
+      "url": "https://github.com/lee3Q"
+    }
+  },
+  "projects": [
+    {
+      "guid": "ouroboros",
+      "name": "Ouroboros",
+      "description": "Ouroboros is an MIT-licensed Python tool that turns a request into a specification and checks whether the implementation meets it. The repository has over 6,000 stars and 600 forks as of December 2026. It runs with several coding tools. A user upgrading one of them can end up with a mix of old and new settings. If setup stops halfway, the user has to decide which files are safe to keep.",
+      "webpageUrl": {
+        "url": "https://github.com/Q00/ouroboros"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/Q00/ouroboros"
+      },
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "tags": [
+        "python",
+        "developer-tools",
+        "testing"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "bank",
+        "type": "bank",
+        "description": "Payment instructions will be shared privately after approval."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "setup-maintenance",
+        "status": "active",
+        "name": "Ouroboros installation and upgrade maintenance",
+        "description": "I'm requesting USD 10,000 for about 160 hours of personal maintenance over one year. I plan to spend 60 hours reproducing installation and upgrade reports using synthetic configurations, 70 hours preparing small fixes and regression tests, and 30 hours retesting supported upgrade paths and documenting recovery steps. I'll keep a public list of reproducible cases with links to proposed fixes, test results and any issues that remain open. This budget excludes earlier contributions, donated subscriptions and any work charged to a research grant. This is an individual request. It does not commit the project team to a release.",
+        "amount": 10000,
+        "currency": "USD",
+        "frequency": "one-time",
+        "channels": [
+          "bank"
+        ]
+      }
+    ]
+  }
+}
