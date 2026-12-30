@@ -23,4 +23,6 @@ The new reuse test failed for both omitted data and a string error on `34f979a`.
 go test -count=1 ./mcp -run 'TestJSONRPCErrorDetails|TestJSONRPCResponse_StringError'
 ```
 
-The full `mcp` package passed with the race detector on Go 1.25.5 and without it on Go 1.27.5. Running `go generate ./...` left the source tree unchanged.
+- All packages passed in a serial test run on Go 1.27.5 with prewarmed build caches for the mock servers. The main module built successfully. Code generation left the tree unchanged. Both modules passed golangci-lint.
+- On Go 1.25.5, the `mcp` package and the separate `otel` module passed with `-race`. The full race run hit a server queue timeout. Retesting `server` passed the queue test but hit a streaming GET timeout, which then passed alone. Both failures also occurred on the unmodified base.
+- Standalone `go vet ./...` reported the same intentional duplicate tag in `quoted_schema_test.go` on both revisions.
