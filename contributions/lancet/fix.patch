@@ -1,0 +1,70 @@
+From 6d6b42b5e60bcc81f4f0735ba1eef1a655dd2022 Mon Sep 17 00:00:00 2001
+From: lee3Q <217872453+lee3Q@users.noreply.github.com>
+Date: Wed, 30 Dec 2026 09:24:46 +0900
+Subject: [PATCH] fix(package): [maputil] reject overflowing OrderedMap JSON
+ keys
+
+---
+ maputil/orderedmap.go      |  6 +++---
+ maputil/orderedmap_test.go | 21 +++++++++++++++++++++
+ 2 files changed, 24 insertions(+), 3 deletions(-)
+
+diff --git a/maputil/orderedmap.go b/maputil/orderedmap.go
+index 9b02712..f89a2f3 100644
+--- a/maputil/orderedmap.go
++++ b/maputil/orderedmap.go
+@@ -464,19 +464,19 @@ func stringToKey[K any](s string) (K, error) {
+ 		rv := reflect.ValueOf(&zero).Elem()
+ 		switch rv.Kind() {
+ 		case reflect.Int, reflect.Int8, reflect.Int16, reflect.Int32, reflect.Int64:
+-			val, err := strconv.ParseInt(s, 10, 64)
++			val, err := strconv.ParseInt(s, 10, rv.Type().Bits())
+ 			if err != nil {
+ 				return zero, err
+ 			}
+ 			rv.SetInt(val)
+ 		case reflect.Uint, reflect.Uint8, reflect.Uint16, reflect.Uint32, reflect.Uint64:
+-			val, err := strconv.ParseUint(s, 10, 64)
++			val, err := strconv.ParseUint(s, 10, rv.Type().Bits())
+ 			if err != nil {
+ 				return zero, err
+ 			}
+ 			rv.SetUint(val)
+ 		case reflect.Float32, reflect.Float64:
+-			val, err := strconv.ParseFloat(s, 64)
++			val, err := strconv.ParseFloat(s, rv.Type().Bits())
+ 			if err != nil {
+ 				return zero, err
+ 			}
+diff --git a/maputil/orderedmap_test.go b/maputil/orderedmap_test.go
+index f908267..13b69b6 100644
+--- a/maputil/orderedmap_test.go
++++ b/maputil/orderedmap_test.go
+@@ -325,3 +325,24 @@ func TestOrderedMap_UnmarshalJSON_ReplaceContents(t *testing.T) {
+ 	assert.Equal([]string{"c", "b"}, om.Keys())
+ 	assert.Equal([]int{3, 4}, om.Values())
+ }
++
++func TestOrderedMap_UnmarshalJSON_NumericKeyBounds(t *testing.T) {
++	assert := internal.NewAssert(t, "TestOrderedMap_UnmarshalJSON_NumericKeyBounds")
++
++	var unsigned OrderedMap[uint8, string]
++	assert.IsNotNil(json.Unmarshal([]byte(`{"0":"keep","256":"overflow"}`), &unsigned))
++	assert.IsNil(json.Unmarshal([]byte(`{"255":"max","0":"min"}`), &unsigned))
++	assert.Equal([]uint8{255, 0}, unsigned.Keys())
++
++	type code int8
++	var signed OrderedMap[code, string]
++	assert.IsNotNil(json.Unmarshal([]byte(`{"-129":"underflow"}`), &signed))
++	assert.IsNotNil(json.Unmarshal([]byte(`{"128":"overflow"}`), &signed))
++	assert.IsNil(json.Unmarshal([]byte(`{"-128":"min","127":"max"}`), &signed))
++	assert.Equal([]code{-128, 127}, signed.Keys())
++
++	var floats OrderedMap[float32, string]
++	assert.IsNotNil(json.Unmarshal([]byte(`{"1e40":"overflow"}`), &floats))
++	assert.IsNil(json.Unmarshal([]byte(`{"1.25":"ok"}`), &floats))
++	assert.Equal([]float32{1.25}, floats.Keys())
++}
+-- 
+2.56.1
+

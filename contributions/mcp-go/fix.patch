@@ -1,0 +1,91 @@
+From fd9ba0725d32e400ccc23129d2c53c2184c779f3 Mon Sep 17 00:00:00 2001
+From: lee3Q <217872453+lee3Q@users.noreply.github.com>
+Date: Wed, 30 Dec 2026 09:32:36 +0900
+Subject: [PATCH] fix(mcp): clear stale data when decoding a new JSON-RPC error
+
+---
+ mcp/error_unmarshal_test.go | 29 +++++++++++++++++++++++++++++
+ mcp/types.go                | 23 +++++++++++++++++++----
+ 2 files changed, 48 insertions(+), 4 deletions(-)
+
+diff --git a/mcp/error_unmarshal_test.go b/mcp/error_unmarshal_test.go
+index a9c3102..fa446d9 100644
+--- a/mcp/error_unmarshal_test.go
++++ b/mcp/error_unmarshal_test.go
+@@ -80,3 +80,32 @@ func TestJSONRPCResponse_StringError(t *testing.T) {
+ 	assert.Equal(t, INTERNAL_ERROR, resp.Error.Code)
+ 	assert.Equal(t, "cursor_invalid", resp.Error.Message)
+ }
++
++func TestJSONRPCErrorDetailsReuse(t *testing.T) {
++	tests := []struct {
++		name   string
++		second string
++	}{
++		{"omitted data", `{"code":-32021,"message":"missing capability"}`},
++		{"string error", `"cursor_invalid"`},
++		{"explicit null", `{"code":-32603,"message":"failed","data":null}`},
++		{"new data", `{"code":-32021,"message":"missing sampling","data":{"capability":"sampling"}}`},
++	}
++	for _, tt := range tests {
++		t.Run(tt.name, func(t *testing.T) {
++			var reused, fresh JSONRPCErrorDetails
++			require.NoError(t, json.Unmarshal([]byte(`{"code":-32021,"message":"missing roots","data":{"capability":"roots"}}`), &reused))
++			require.NoError(t, json.Unmarshal([]byte(tt.second), &reused))
++			require.NoError(t, json.Unmarshal([]byte(tt.second), &fresh))
++			assert.Equal(t, fresh, reused)
++		})
++	}
++}
++
++func TestJSONRPCErrorDetailsTypedData(t *testing.T) {
++	var data UnsupportedProtocolVersionData
++	details := JSONRPCErrorDetails{Data: &data}
++	require.NoError(t, json.Unmarshal([]byte(`{"code":-32022,"message":"unsupported","data":{"requested":"2025-11-25"}}`), &details))
++	assert.Same(t, &data, details.Data)
++	assert.Equal(t, "2025-11-25", data.Requested)
++}
+diff --git a/mcp/types.go b/mcp/types.go
+index 79c4645..c0df8dd 100644
+--- a/mcp/types.go
++++ b/mcp/types.go
+@@ -584,8 +584,24 @@ type JSONRPCErrorDetails struct {
+ // return the error as a plain string (e.g. "cursor_invalid").
+ func (e *JSONRPCErrorDetails) UnmarshalJSON(data []byte) error {
+ 	// Try the spec-compliant object shape first.
+-	type plain JSONRPCErrorDetails
+-	if err := json.Unmarshal(data, (*plain)(e)); err == nil {
++	var raw *struct {
++		Code    int             `json:"code"`
++		Message string          `json:"message"`
++		Data    json.RawMessage `json:"data"`
++	}
++	if err := json.Unmarshal(data, &raw); err == nil {
++		if raw == nil {
++			return nil // JSON null leaves the receiver unchanged.
++		}
++		next := JSONRPCErrorDetails{Code: raw.Code, Message: raw.Message}
++		if raw.Data != nil {
++			// Preserve caller-provided decode targets only when data is present.
++			next.Data = e.Data
++			if err := json.Unmarshal(raw.Data, &next.Data); err != nil {
++				return err
++			}
++		}
++		*e = next
+ 		return nil
+ 	}
+ 	// Some servers (e.g. Slack MCP) return a bare string.
+@@ -593,8 +609,7 @@ func (e *JSONRPCErrorDetails) UnmarshalJSON(data []byte) error {
+ 	if err := json.Unmarshal(data, &msg); err != nil {
+ 		return fmt.Errorf("error field is neither an object nor a string: %w", err)
+ 	}
+-	e.Code = INTERNAL_ERROR
+-	e.Message = msg
++	*e = JSONRPCErrorDetails{Code: INTERNAL_ERROR, Message: msg}
+ 	return nil
+ }
+ 
+-- 
+2.56.1
+

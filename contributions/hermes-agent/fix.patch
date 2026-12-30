@@ -1,0 +1,78 @@
+From 89d02245c2a8df543a0a162b5a87dd1a0e433324 Mon Sep 17 00:00:00 2001
+From: lee3Q <217872453+lee3Q@users.noreply.github.com>
+Date: Wed, 30 Dec 2026 09:34:03 +0900
+Subject: [PATCH] perf(plugins): avoid a second staged selection scan during
+ updates
+
+---
+ hermes_cli/plugins_transaction.py                     | 11 +++++++++--
+ .../test_plugin_update_activation_consent.py          |  8 +++++++-
+ 2 files changed, 16 insertions(+), 3 deletions(-)
+
+diff --git a/hermes_cli/plugins_transaction.py b/hermes_cli/plugins_transaction.py
+index 9bb1985c..c9613db7 100644
+--- a/hermes_cli/plugins_transaction.py
++++ b/hermes_cli/plugins_transaction.py
+@@ -68,6 +68,12 @@ def consent_turning_on(target: Path, staged: Path, manifest: dict, *, interactiv
+         raise pc.PluginOperationError(
+             f"Invalid Python dependency declaration: {exc}", failure_class="manifest_invalid"
+         ) from exc
++    _ask_to_turn_on(target, manifest, interactive=interactive)
++
++
++def _ask_to_turn_on(target: Path, manifest: dict, *, interactive: bool) -> None:
++    from hermes_cli import plugins_cmd as pc
++
+     name = str(manifest.get("name") or target.name)
+     if not (interactive and pc._is_tty()):
+         raise pc.PluginOperationError(
+@@ -118,12 +124,13 @@ def _refresh_declared_dependencies(
+         return  # a disabled plugin's deps are admitted (and consented) by `hermes plugins enable`
+     before, after = read_python_declaration(target), read_python_declaration(staged)
+     after_needs = needs_workspace_member(after)
++    was_active = staged_plugin_active(target, target)
+     if not after_needs:
+-        consent_turning_on(target, staged, manifest, interactive=interactive)
++        if not was_active:
++            _ask_to_turn_on(target, manifest, interactive=interactive)
+         return
+     # A plugin this update turns on (e.g. it becomes a default-on model provider) never had its requirements
+     # admitted: every one of them is new to the shared environment, however unchanged the manifest is.
+-    was_active = staged_plugin_active(target, target)
+     before_needs = was_active and needs_workspace_member(before)
+     admitted = before.install_requirements if was_active else ()
+     added = tuple(spec for spec in unsatisfied_requirements(after) if spec not in admitted)
+diff --git a/tests/hermes_cli/test_plugin_update_activation_consent.py b/tests/hermes_cli/test_plugin_update_activation_consent.py
+index 5306689c..d680dbaa 100644
+--- a/tests/hermes_cli/test_plugin_update_activation_consent.py
++++ b/tests/hermes_cli/test_plugin_update_activation_consent.py
+@@ -11,6 +11,7 @@ import os
+ import subprocess
+ from pathlib import Path
+ from types import SimpleNamespace
++from unittest.mock import patch
+ 
+ import pytest
+ 
+@@ -85,12 +86,17 @@ def test_unattended_update_that_turns_a_plugin_on_is_refused(world):
+     """The dashboard/Desktop update has nobody to ask: the update is refused and the old,
+     inactive version stays in place without its module ever running."""
+     from hermes_cli import plugins_cmd
++    from pm import workspace
+ 
+     _push_version(world, "2", "model-provider")
+ 
+-    result = plugins_cmd.dashboard_update_user_plugin("quiet")
++    with patch.object(workspace, "enabled_plugin_dirs", wraps=workspace.enabled_plugin_dirs) as selections:
++        result = plugins_cmd.dashboard_update_user_plugin("quiet")
+ 
+     assert result["ok"] is False, result
++    assert "turns the plugin on" in result["error"]
++    # Each selection walks every profile. Consent needs at most one walk per tree (staged and installed).
++    assert selections.call_count <= 2
+     assert _version(world.target) == "1"
+     assert not plugins_cmd._default_on(world.target, "user")
+     assert not world.marker.exists()
+-- 
+2.56.1
+
