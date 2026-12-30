@@ -7,7 +7,7 @@ I work on agent runtimes, execution recovery, and verification.
 > **I begin with distrust.** When an agent says the work is done, I want to see what ran and what changed.
 
 <!-- AUTO-SUMMARY:START -->
-[183 public merged PRs across 37 repositories](https://github.com/search?q=is%3Apr%20author%3Alee3Q%20is%3Amerged%20is%3Apublic%20-user%3Alee3Q&type=pullrequests) outside my personal GitHub namespace.
+[185 public merged PRs across 39 repositories](https://github.com/search?q=is%3Apr%20author%3Alee3Q%20is%3Amerged%20is%3Apublic%20-user%3Alee3Q&type=pullrequests) outside my personal GitHub namespace.
 <!-- AUTO-SUMMARY:END -->
 
 ## Primary work
@@ -71,11 +71,13 @@ My main upstream focus is provider streaming and cancellation in Gajae Code.
 <summary>More projects with one merged PR</summary>
 
 - **calamine** · [xls: return an error on truncated formula tokens](https://github.com/tafia/calamine/pull/852)
+- **chrono** · [fix(en): recognize tues as a weekday abbreviation](https://github.com/wanasit/chrono/pull/688)
 - **dasel** · [fix(xml): write int, float and bool values as elements](https://github.com/TomWright/dasel/pull/570)
 - **dependency-cruiser** · [fix: no empty first line when the first word is wider than the wrap width](https://github.com/sverweij/dependency-cruiser/pull/1121)
 - **dust** · [fix(config): reject min-size values that overflow](https://github.com/bootandy/dust/pull/647)
 - **fjall** · [fix: restore sequence number counter from the meta keyspace on recovery](https://github.com/fjall-rs/fjall/pull/361)
 - **grape** · [Allow scalar custom type fallback after collection coercion](https://github.com/ruby-grape/grape/pull/3109)
+- **handlebars-rust** · [Resolve \`../\` that walks past the block stack as missing](https://github.com/sunng87/handlebars-rust/pull/820)
 - **jsoncpp** · [test: run the jsontestrunner command without a shell](https://github.com/open-source-parsers/jsoncpp/pull/1735)
 - **kevin** · [Fix critical device stop, bridge access and demo reporting failures](https://github.com/sergiobuilds/kevin/pull/16)
 - **khal** · [Avoid yearless date parsing warnings while preserving parse errors](https://github.com/pimutils/khal/pull/1510)
