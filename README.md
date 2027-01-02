@@ -6,18 +6,16 @@ I work on agent runtimes, execution recovery, and verification.
 
 > **I begin with distrust.** When an agent says the work is done, I want to see what ran and what changed.
 
-<!-- AUTO-SUMMARY:START -->
-[245 public merged PRs across 42 repositories](https://github.com/search?q=is%3Apr%20author%3Alee3Q%20is%3Amerged%20is%3Apublic%20-user%3Alee3Q&type=pullrequests) outside my personal GitHub namespace.
-<!-- AUTO-SUMMARY:END -->
+## What counts as a successful run?
 
-## Primary work
+In [Ouroboros](https://github.com/Q00/ouroboros), an agent can show a Python command that writes a file. What if the command never ran?
 
-### Ouroboros
+My first proposal changed several verification rules at once. After a maintainer asked me to narrow the scope, I focused on Python’s `pathlib`. The verifier now requires evidence from the run that the agent wrote to the reported path. I added tests for cases where a write appears only in a quoted argument or a comment. [Original proposal](https://github.com/Q00/ouroboros/pull/1751) · [Merged change and tests](https://github.com/Q00/ouroboros/pull/1764)
 
-Ouroboros turns a conversation into a specification, runs it through an agent, and checks the result against the acceptance criteria. I maintain the execution and verification paths that connect those steps.
+The reverse can happen, too. A background job can finish even when the client stops waiting. I bounded how long each poll waits and made it possible to recover the final result from the execution snapshot. [Recovery and timeout tests](https://github.com/Q00/ouroboros/pull/1622)
 
-- **Execution recovery** · Made background job polling and recovery more reliable. [PR #1622](https://github.com/Q00/ouroboros/pull/1622)
-- **Verification** · Bound reported file writes to evidence for the exact path. [PR #1764](https://github.com/Q00/ouroboros/pull/1764)
+## More work on Ouroboros
+
 - **Runtime integration** · Added the Zcode backend and LLM adapter. [PR #1568](https://github.com/Q00/ouroboros/pull/1568) · [PR #1595](https://github.com/Q00/ouroboros/pull/1595)
 - **Maintenance** · Reviewed provider test fixes and merged a contributor’s logging fix. [Example review](https://github.com/Q00/ouroboros/pull/2753#pullrequestreview-5637796570) · [Example merge](https://github.com/Q00/ouroboros/pull/2710)
 
@@ -25,7 +23,14 @@ Ouroboros turns a conversation into a specification, runs it through an agent, a
 [133 merged PRs](https://github.com/Q00/ouroboros/pulls?q=is%3Apr%20author%3Alee3Q%20is%3Amerged) in Ouroboros · [Project architecture](https://github.com/Q00/ouroboros/blob/main/docs/how-ouroboros-works.md)
 <!-- AUTO-PRIMARY:END -->
 
-## Recurring upstream contributions
+## Open source contributions
+
+<!-- AUTO-SUMMARY:START -->
+[245 public merged PRs across 42 repositories](https://github.com/search?q=is%3Apr%20author%3Alee3Q%20is%3Amerged%20is%3Apublic%20-user%3Alee3Q&type=pullrequests) outside my personal GitHub namespace.
+<!-- AUTO-SUMMARY:END -->
+
+<details>
+<summary>Recurring contributions and individual patches</summary>
 
 My main upstream focus is provider streaming and cancellation in Gajae Code.
 
@@ -62,7 +67,7 @@ My main upstream focus is provider streaming and cancellation in Gajae Code.
 </details>
 <!-- AUTO-RECURRING:END -->
 
-## One-off contributions
+### One-off contributions
 
 <!-- AUTO-ONE-OFF:START -->
 - **Dexie.js** · [Pass the depth counter into KeyPaths array elements (fixes #2373)](https://github.com/dexie/Dexie.js/pull/2374)
@@ -99,6 +104,8 @@ My main upstream focus is provider streaming and cancellation in Gajae Code.
 
 </details>
 <!-- AUTO-ONE-OFF:END -->
+
+</details>
 
 ## Personal research & writing
 
