@@ -7,7 +7,7 @@ I work on agent runtimes, execution recovery, and verification.
 > **I begin with distrust.** When an agent says the work is done, I want to see what ran and what changed.
 
 <!-- AUTO-SUMMARY:START -->
-[239 public merged PRs across 39 repositories](https://github.com/search?q=is%3Apr%20author%3Alee3Q%20is%3Amerged%20is%3Apublic%20-user%3Alee3Q&type=pullrequests) outside my personal GitHub namespace.
+[245 public merged PRs across 42 repositories](https://github.com/search?q=is%3Apr%20author%3Alee3Q%20is%3Amerged%20is%3Apublic%20-user%3Alee3Q&type=pullrequests) outside my personal GitHub namespace.
 <!-- AUTO-SUMMARY:END -->
 
 ## Primary work
@@ -49,6 +49,7 @@ My main upstream focus is provider streaming and cancellation in Gajae Code.
 
 - **doxygen** · [5 merged PRs](https://github.com/doxygen/doxygen/pulls?q=is%3Apr%20author%3Alee3Q%20is%3Amerged)
 - **javalin** · [5 merged PRs](https://github.com/javalin/javalin/pulls?q=is%3Apr%20author%3Alee3Q%20is%3Amerged)
+- **markdown** · [3 merged PRs](https://github.com/gomarkdown/markdown/pulls?q=is%3Apr%20author%3Alee3Q%20is%3Amerged)
 - **thinkjs** · [3 merged PRs](https://github.com/thinkjs/thinkjs/pulls?q=is%3Apr%20author%3Alee3Q%20is%3Amerged)
 - **oh-my-claudecode** · [3 merged PRs](https://github.com/Yeachan-Heo/oh-my-claudecode/pulls?q=is%3Apr%20author%3Alee3Q%20is%3Amerged)
 - **oh-my-codex** · [3 merged PRs](https://github.com/Yeachan-Heo/oh-my-codex/pulls?q=is%3Apr%20author%3Alee3Q%20is%3Amerged)
@@ -56,6 +57,7 @@ My main upstream focus is provider streaming and cancellation in Gajae Code.
 - **user-scanner** · [2 merged PRs](https://github.com/kaifcodec/user-scanner/pulls?q=is%3Apr%20author%3Alee3Q%20is%3Amerged)
 - **ourolabs-web** · [2 merged PRs](https://github.com/Ouro-labs/ourolabs-web/pulls?q=is%3Apr%20author%3Alee3Q%20is%3Amerged)
 - **sipsorcery** · [2 merged PRs](https://github.com/sipsorcery-org/sipsorcery/pulls?q=is%3Apr%20author%3Alee3Q%20is%3Amerged)
+- **handlebars-rust** · [2 merged PRs](https://github.com/sunng87/handlebars-rust/pulls?q=is%3Apr%20author%3Alee3Q%20is%3Amerged)
 
 </details>
 <!-- AUTO-RECURRING:END -->
@@ -77,7 +79,6 @@ My main upstream focus is provider streaming and cancellation in Gajae Code.
 - **dust** · [fix(config): reject min-size values that overflow](https://github.com/bootandy/dust/pull/647)
 - **fjall** · [fix: restore sequence number counter from the meta keyspace on recovery](https://github.com/fjall-rs/fjall/pull/361)
 - **grape** · [Allow scalar custom type fallback after collection coercion](https://github.com/ruby-grape/grape/pull/3109)
-- **handlebars-rust** · [Resolve \`../\` that walks past the block stack as missing](https://github.com/sunng87/handlebars-rust/pull/820)
 - **jsoncpp** · [test: run the jsontestrunner command without a shell](https://github.com/open-source-parsers/jsoncpp/pull/1735)
 - **kevin** · [Fix critical device stop, bridge access and demo reporting failures](https://github.com/sergiobuilds/kevin/pull/16)
 - **khal** · [Avoid yearless date parsing warnings while preserving parse errors](https://github.com/pimutils/khal/pull/1510)
@@ -86,8 +87,10 @@ My main upstream focus is provider streaming and cancellation in Gajae Code.
 - **opencommit** · [fix(prompts): prioritize changed lines over diff context (#427)](https://github.com/di-sukharev/opencommit/pull/611)
 - **ouroboros-site** · [Clarify uv prerequisite for Claude plugin](https://github.com/Ouro-labs/ouroboros-site/pull/13)
 - **ozzo-validation** · [fix: check map key assignability in the right direction](https://github.com/go-ozzo/ozzo-validation/pull/237)
+- **pydantic-settings** · [Use each nested model’s byte encoding in CliApp.serialize](https://github.com/pydantic/pydantic-settings/pull/1296)
 - **resvg** · [Ignore references from \`display="none"\` elements when detecting circular references](https://github.com/linebender/resvg/pull/1271)
 - **sq** · [fix(json): ingest integers above 2^53 without losing precision](https://github.com/neilotoole/sq/pull/1433)
+- **Swashbuckle.AspNetCore** · [Fix action-level ConsumesAttribute merging with controller-level instead of overriding](https://github.com/domaindrivendev/Swashbuckle.AspNetCore/pull/4302)
 - **sysinfo** · [Fix Linux boot\_time fallback returning uptime instead of an epoch time](https://github.com/GuillaumeGomez/sysinfo/pull/1835)
 - **System.IO.Abstractions** · [fix: make MockFileStream flush tolerant of concurrent file deletion](https://github.com/TestableIO/System.IO.Abstractions/pull/1614)
 - **trafilatura** · [fix(baseline): skip Discourse topics whose posts are not a list](https://github.com/adbar/trafilatura/pull/1088)
